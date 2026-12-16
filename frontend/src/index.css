@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.22s ease-out both;
+}
+
+/* Smooth custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(113, 113, 122, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(113, 113, 122, 0.55);
+}
+
+/* Smooth transitions across theme switches */
+html,
+body,
+aside,
+main,
+header {
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+/* ── Light Theme Overrides (triggered when html.light is active) ── */
+html.light body,
+html.light .bg-\[\#0a0a0f\] {
+  background-color: #f4f6fb !important;
+  color: #18181b !important;
+}
+
+html.light .bg-\[\#111118\],
+html.light .bg-\[\#0d0d13\],
+html.light .bg-\[\#0d0d14\]\/90,
+html.light .bg-\[\#0d0d14\]\/95,
+html.light .bg-\[\#101018\] {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-\[\#14141e\],
+html.light .bg-\[\#16161f\],
+html.light .bg-\[\#161622\],
+html.light .bg-\[\#181824\],
+html.light .bg-\[\#181826\],
+html.light .bg-\[\#202032\] {
+  background-color: #ffffff !important;
+  color: #18181b !important;
+}
+
+html.light .hover\:bg-\[\#1a1a28\]:hover,
+html.light .hover\:bg-\[\#181824\]:hover,
+html.light .hover\:bg-\[\#20202e\]:hover,
+html.light .hover\:bg-\[\#28283e\]:hover {
+  background-color: #eef2ff !important;
+}
+
+html.light .border-\[\#1e1e2e\],
+html.light .border-\[\#222234\],
+html.light .border-\[\#232334\],
+html.light .border-\[\#242436\],
+html.light .border-\[\#252538\],
+html.light .border-\[\#262638\],
+html.light .border-\[\#26263a\],
+html.light .border-\[\#2a2a3e\] {
+  border-color: #e2e8f0 !important;
+}
+
+html.light .text-white:not(.bg-gradient-to-r *):not(.bg-gradient-to-tr *):not(.bg-gradient-to-br *):not(.bg-red-600 *):not(.bg-purple-600 *) {
+  color: #0f172a !important;
+}
+
+html.light h1.text-white,
+html.light h2.text-white,
+html.light .text-zinc-100,
+html.light .text-zinc-200 {
+  color: #0f172a !important;
+}
+
+html.light .text-zinc-300 {
+  color: #334155 !important;
+}
+
+html.light .text-zinc-400,
+html.light .text-zinc-500 {
+  color: #64748b !important;
+}
+
+html.light .bg-gradient-to-r.from-purple-600.to-blue-600,
+html.light .bg-gradient-to-r.from-purple-600.to-blue-600 *,
+html.light .bg-purple-600,
+html.light .bg-purple-600 *,
+html.light .bg-red-600,
+html.light .bg-red-600 * {
+  color: #ffffff !important;
+}
+
+html.light .bg-black\/30,
+html.light .bg-black\/40 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .bg-black\/60 {
+  background-color: #1e293b !important;
+  color: #f8fafc !important;
+}

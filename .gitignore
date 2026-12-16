@@ -1,0 +1,56 @@
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Local AI Models & Weights (downloaded automatically at runtime)
+backend/models/
+models/
+*.gguf
+*.bin
+*.safetensors
+
+# SQLite Databases
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+backend/smartvoice.db
+backend/smartvoice.db-wal
+backend/smartvoice.db-shm
+
+# Environment Variables & Secrets
+.env
+.env.local
+backend/.env
+
+# Node & Frontend Build Artifacts
+node_modules/
+frontend/node_modules/
+frontend/dist/
+dist/
+.npm
+*.tsbuildinfo
+
+# Browser Automation, Temp & Generated Files
+chrome_tmp/
+backend/chrome_tmp/
+screenshots/
+*.zip
+*.pdf
+
+# Logs & OS / IDE Files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
